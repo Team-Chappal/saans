@@ -1,0 +1,71 @@
+1
+00:00:01,200 --> 00:00:02,850
+This is Meera.
+
+2
+00:00:02,900 --> 00:00:08,192
+She is a health worker. Every evening, the mothers bring their babies to her.
+
+3
+00:00:08,600 --> 00:00:11,475
+Tonight, a little girl has a cough.
+
+4
+00:00:12,000 --> 00:00:18,210
+To decide if she needs a doctor today, Meera counts her breaths, for one whole minute.
+
+5
+00:00:18,400 --> 00:00:22,351
+50 or more, and the baby must go to the clinic.
+
+6
+00:00:24,400 --> 00:00:26,701
+Meera counts 47.
+
+7
+00:00:26,900 --> 00:00:29,613
+But the baby really took 52.
+
+8
+00:00:29,800 --> 00:00:33,643
+So she is sent home. And nothing is written down.
+
+9
+00:00:35,400 --> 00:00:37,441
+Now, meet SAANS.
+
+10
+00:00:40,600 --> 00:00:45,881
+Step one. Rest the phone on the baby's chest, for 30 seconds.
+
+11
+00:00:46,000 --> 00:00:48,321
+The phone feels every breath.
+
+12
+00:00:49,600 --> 00:00:53,960
+Step two. It counts, and checks the rule for her age.
+
+13
+00:00:54,600 --> 00:01:00,467
+The rate is 54 breaths a minute. Refer today, and check for chest indrawing.
+
+14
+00:01:02,600 --> 00:01:06,656
+Step three. If the baby wriggles, it will not guess.
+
+15
+00:01:06,800 --> 00:01:11,570
+This reading is not reliable. Count the breaths by hand for one minute.
+
+16
+00:01:13,000 --> 00:01:18,776
+It never names a disease. It needs no internet. Nothing leaves the phone.
+
+17
+00:01:20,800 --> 00:01:24,665
+Tonight, the little girl goes to the clinic, in time.
+
+18
+00:01:29,400 --> 00:01:33,559
+That is SAANS. It decides who is seen first.

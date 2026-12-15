@@ -1,0 +1,24 @@
+SAANS launch film
+
+Made with Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), Dark Tech Keynote style.
+The drawing engine (engine.js) is adapted from that style's demo code, MIT licence.
+
+Picture
+- Every frame is drawn in code (Canvas 2D). No generated images, no stock footage.
+- The phone screens are a concept interface. The Android app is not built yet.
+- The spoken card, refusal text and blocked sentence are the strings printed by node reference/demo.mjs in this repository.
+
+Facts
+- 725,000 children under five each year: UNICEF, unicef.org/topics/pneumonia (REF-17 in docs/08-appendix/REFERENCES.md).
+- The counted 47 and actual 52 values are an illustrative example, labelled as such on screen.
+- The IMCI fast-breathing threshold of 50 for age 2 to 12 months: WHO IMCI chart booklet (REF-01).
+
+Fonts (SIL Open Font License 1.1, licence files in fonts/)
+- Inter, Inter Tight: Rasmus Andersson
+- JetBrains Mono: The JetBrains Mono Project Authors
+
+Voice
+- Kokoro TTS v1.0 (hexgrad/Kokoro-82M, Apache 2.0) via kokoro-onnx, voices af_heart (narrator) and am_michael (phone), run offline
+
+Music and sound
+- Original score and all foley synthesised in numpy (mix.py, with helpers from the library's core/audio/sfx.py, MIT)

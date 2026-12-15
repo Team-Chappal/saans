@@ -2,6 +2,20 @@
 
 **A breath counter that refuses bad readings, for community health workers, built on a phone.**
 
+<p align="center">
+  <a href="https://youtu.be/Let7Fzok0SQ" title="Watch the SAANS film on YouTube">
+    <img src="assets/media/saans-film-preview.gif" width="760" alt="A preview of the SAANS film: Meera, a health worker, counts a baby's breaths by hand and gets it wrong, then rests her phone on the baby's chest, which shows 54 breaths a minute and Refer today, and refuses a shaky reading.">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/Let7Fzok0SQ"><img src="https://img.shields.io/badge/Watch_the_film-1:36_on_YouTube-E4613F?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the film on YouTube"></a>
+  &nbsp;
+  <a href="https://docs.google.com/presentation/d/1tdiXNLFFHfUeczeDdqx4e0-UUsuj1_C_/edit?usp=sharing"><img src="https://img.shields.io/badge/Pitch_deck-Google_Slides-3FA7A0?style=for-the-badge&logo=googleslides&logoColor=white" alt="Open the pitch deck in Google Slides"></a>
+</p>
+
+<p align="center"><sub>The preview loops a few moments from the film. Click it for the full film with sound.</sub></p>
+
 SAANS turns an ordinary Android handset into the breath counter that the childhood pneumonia referral rule depends on. A health worker rests the phone on a patient's sternum for thirty seconds. The app measures respiratory rate from the accelerometer, flags wheeze and crackle from the microphone, refuses to answer when the recording is too poor to trust, and speaks a referral decision in the local language. An on-device assistant explains the decision when asked and cannot change it. It runs entirely on the device, with no network, no server and no upload.
 
 > [!IMPORTANT]
@@ -10,9 +24,10 @@ SAANS turns an ordinary Android handset into the breath counter that the childho
 
 > [!TIP]
 > **Marking this in five minutes.**
-> 1. Read the warning under "What SAANS does". It is the boundary every other sentence obeys.
-> 2. Run `node tools/check.mjs` and `node --test reference/test/`. Both must pass, and neither installs anything.
-> 3. Run `node reference/demo.mjs` and watch the refusal, then the blocked model sentence.
+> 1. Watch the [96 second film](https://youtu.be/Let7Fzok0SQ), or flip through the [pitch deck](https://docs.google.com/presentation/d/1tdiXNLFFHfUeczeDdqx4e0-UUsuj1_C_/edit?usp=sharing).
+> 2. Read the warning under "What SAANS does". It is the boundary every other sentence obeys.
+> 3. Run `node tools/check.mjs` and `node --test reference/test/`. Both must pass, and neither installs anything.
+> 4. Run `node reference/demo.mjs` and watch the refusal, then the blocked model sentence.
 >
 > The rest is detail, and the [documentation index](docs/README.md) routes it.
 
@@ -113,9 +128,24 @@ saans/
   research/analysis/   Python parity harness for the rate pipeline
   design/              refusal taxonomy, prototype notes and interface sketches
   assets/diagrams/     exported diagrams
+  assets/media/        the looping film preview used on this page
+  film/saans-story/    "One Breath at a Time", the story film, with its source
+  film/saans-launch/   an earlier keynote-style cut of the same story
 ```
 
 Start at the [documentation index](docs/README.md).
+
+## Film and pitch deck
+
+| What | Where | Notes |
+|---|---|---|
+| The film, 1 minute 36 seconds | [YouTube](https://youtu.be/Let7Fzok0SQ), or the file [film/saans-story/one-breath-at-a-time.mp4](film/saans-story/one-breath-at-a-time.mp4) | English narration and captions, [subtitles](film/saans-story/subtitles_en.srt) |
+| The pitch deck | [Google Slides](https://docs.google.com/presentation/d/1tdiXNLFFHfUeczeDdqx4e0-UUsuj1_C_/edit?usp=sharing) | |
+| How the film was made | [treatment](film/saans-story/TREATMENT.md), [credits](film/saans-story/CREDITS), [build script](film/saans-story/build.sh) | |
+
+The film tells the problem as a story. Meera, a health worker, counts a coughing baby's breaths by hand, gets 47 when the baby took 52, and the baby is nearly sent home. Then the same visit with SAANS, in three steps: rest the phone on the chest, read the count against the WHO threshold, and refuse a shaky reading.
+
+Every frame, the score and the narration were made in code with [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar), in its Mid-century Cartoon style. There is no stock footage and no generated video. The phone screens in the film are a concept interface, because the Android app is not built yet. The 47 and 52 are an illustrative example, not a measurement, and the spoken card and refusal match what `node reference/demo.mjs` prints.
 
 ## Quick start
 

@@ -1,0 +1,19 @@
+[
+  {"id": "n01", "voice": "af_heart", "speed": 0.94, "text": "Every year, more than seven hundred and twenty-five thousand children under five die from pneumonia.", "asr": "Every year, more than 725,000 children under 5 die from pneumonia.", "sub": "Every year, more than 725,000 children under five die from pneumonia."},
+  {"id": "n02", "voice": "af_heart", "speed": 0.94, "text": "For a child with a cough, the first decision often rests on one number.", "sub": "For a child with a cough, the first decision often rests on one number."},
+  {"id": "n03", "voice": "af_heart", "speed": 0.94, "text": "A health worker counts the breaths by hand, for one full minute.", "sub": "A health worker counts the breaths by hand, for one full minute."},
+  {"id": "n04", "voice": "af_heart", "speed": 0.94, "text": "Count a few breaths wrong, and a child who needs care can be sent home.", "sub": "Count a few breaths wrong, and a child who needs care can be sent home."},
+  {"id": "n05", "voice": "af_heart", "speed": 0.94, "text": "And the count is never written down.", "sub": "And the count is never written down."},
+  {"id": "n06", "voice": "af_heart", "speed": 0.9, "text": "This is Saans.", "asr": "This is Sans.", "sub": "This is SAANS."},
+  {"id": "n07", "voice": "af_heart", "speed": 0.94, "text": "She rests her phone on the child's chest for thirty seconds.", "sub": "She rests her phone on the child's chest for 30 seconds."},
+  {"id": "n08", "voice": "af_heart", "speed": 0.94, "text": "The motion sensor follows every breath.", "sub": "The motion sensor follows every breath."},
+  {"id": "n09", "voice": "af_heart", "speed": 0.94, "text": "The phone applies the World Health Organization threshold, and gives a clear answer.", "sub": "The phone applies the World Health Organization threshold, and gives a clear answer."},
+  {"id": "n10", "voice": "af_heart", "speed": 0.94, "text": "Spoken aloud, in her own language.", "sub": "Spoken aloud, in her own language."},
+  {"id": "p01", "voice": "am_michael", "speed": 1.0, "text": "The rate is fifty-four breaths a minute. Refer today, and check for chest indrawing.", "asr": "The rate is fifty-four breaths a minute. Refer today, and check for chest in drawing.", "sub": "The rate is 54 breaths a minute. Refer today, and check for chest indrawing.", "phone": true},
+  {"id": "n11", "voice": "af_heart", "speed": 0.94, "text": "But if the phone moves, Saans refuses to guess.", "asr": "But if the phone moves, Sans refuses to guess.", "sub": "But if the phone moves, SAANS refuses to guess."},
+  {"id": "p02", "voice": "am_michael", "speed": 1.0, "text": "This reading is not reliable. Count the breaths by hand for one minute.", "sub": "This reading is not reliable. Count the breaths by hand for one minute.", "phone": true},
+  {"id": "n12", "voice": "af_heart", "speed": 0.94, "text": "Its assistant can explain the decision. It can never change it, and it never names a disease.", "sub": "Its assistant can explain the decision. It can never change it, and it never names a disease."},
+  {"id": "n12b", "voice": "af_heart", "speed": 0.94, "text": "Every sentence is checked before it is spoken.", "sub": "Every sentence is checked before it is spoken."},
+  {"id": "n13", "voice": "af_heart", "speed": 0.94, "text": "No network. No server. Nothing leaves the phone.", "sub": "No network. No server. Nothing leaves the phone."},
+  {"id": "n14", "voice": "af_heart", "speed": 0.9, "text": "Saans. It decides who is seen first.", "asr": "Sans. It decides who is seen first.", "sub": "SAANS. It decides who is seen first."}
+]

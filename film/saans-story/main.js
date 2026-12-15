@@ -1,0 +1,13 @@
+import { textures } from './engine/toon.js';
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+await Promise.all(['700 80px Oleo', '400 80px Oleo', '80px Slab', '400 40px Jost', '500 40px Jost', '600 40px Jost', '700 40px Jost'].map(f => document.fonts.load(f)));
+textures();
+const get = async (u, d) => { try { const r = await fetch(u); return r.ok ? await r.json() : d; } catch { return d; } };
+const film = await import('./film.js');
+film.setLines(await get('lines.json', []), await get('voices/dur.json', {}));
+const scratch = document.createElement('canvas'); scratch.width = 1920; scratch.height = 1080; const sg = scratch.getContext('2d');
+const Q = new URLSearchParams(location.search);
+window.DUR = film.DUR; window.EV = film.events(); window.SRT = film.cues();
+window.TEXTS = t => film.textsAt(sg, t);
+window.render = t => film.renderFilm(g, t, { nosub: Q.has('nosub') });
+window.READY = true;

@@ -1,0 +1,26 @@
+One Breath at a Time: the SAANS story film
+
+Made with Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), Mid-century Cartoon style.
+The drawing engine (engine/toon.js, engine/chars.js, engine/icons.js) is the style's demo code, MIT licence.
+engine/chars.js is adapted for this film: a sari, a hair bun and a bindi for Meera and the mothers.
+
+Picture
+- Every frame is drawn in code (Canvas 2D). No generated images, no stock footage.
+- Meera, the mothers, the baby and the village are fictional. The story is illustrative.
+- The 47 counted and 52 real breaths are an illustrative example, not a measurement.
+- The phone screens are a concept interface; the Android app is not built yet.
+- The spoken card and the refusal text match node reference/demo.mjs in the SAANS repository.
+- The referral threshold of 50 for age 2 to 12 months is the WHO IMCI fast-breathing threshold (REF-01).
+
+Fonts (SIL Open Font License 1.1, licence files in fonts/)
+- Oleo Script: Soytutype Fonts
+- Alfa Slab One: JM Sole
+- Jost: Owen Earl (indestructible type*)
+
+Voice
+- Kokoro TTS v1.0 (hexgrad/Kokoro-82M, Apache 2.0) via kokoro-onnx, run offline.
+  Narrator: af_bella, the voice of the library's Firefly Pointillism film. The phone: am_michael.
+
+Music and sound
+- Original cool-jazz score and all foley and ambience synthesised in numpy (mix.py), with helpers from the
+  library's core/audio/sfx.py (MIT).

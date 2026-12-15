@@ -1,0 +1,20 @@
+[
+  {"id": "v01", "voice": "af_bella", "speed": 0.82, "text": "This is Meera.", "asr": "This is Mira.", "sub": "This is Meera."},
+  {"id": "v02", "voice": "af_bella", "speed": 0.82, "text": "She is a health worker. Every evening, the mothers bring their babies to her.", "sub": "She is a health worker. Every evening, the mothers bring their babies to her."},
+  {"id": "v03", "voice": "af_bella", "speed": 0.82, "text": "Tonight, a little girl has a cough.", "sub": "Tonight, a little girl has a cough."},
+  {"id": "v04", "voice": "af_bella", "speed": 0.82, "text": "To decide if she needs a doctor today, Meera counts her breaths, for one whole minute.", "asr": "To decide if she needs a doctor today, Mira counts her breaths for one whole minute.", "sub": "To decide if she needs a doctor today, Meera counts her breaths, for one whole minute."},
+  {"id": "v05", "voice": "af_bella", "speed": 0.82, "text": "Fifty or more, and the baby must go to the clinic.", "asr": "50 or more, and the baby must go to the clinic.", "sub": "50 or more, and the baby must go to the clinic."},
+  {"id": "v06", "voice": "af_bella", "speed": 0.82, "text": "Meera counts forty-seven.", "asr": "Mira counts 47.", "sub": "Meera counts 47."},
+  {"id": "v07", "voice": "af_bella", "speed": 0.82, "text": "But the baby really took fifty-two.", "asr": "But the baby really took 52.", "sub": "But the baby really took 52."},
+  {"id": "v08", "voice": "af_bella", "speed": 0.82, "text": "So she is sent home. And nothing is written down.", "sub": "So she is sent home. And nothing is written down."},
+  {"id": "v09", "voice": "af_bella", "speed": 0.8, "text": "Now, meet Saans.", "asr": "Now, meet Sans.", "sub": "Now, meet SAANS."},
+  {"id": "v10", "voice": "af_bella", "speed": 0.82, "text": "Step one. Rest the phone on the baby's chest, for thirty seconds.", "asr": "Step one. Rest the phone on the baby's chest, for 30 seconds.", "sub": "Step one. Rest the phone on the baby's chest, for 30 seconds."},
+  {"id": "v11", "voice": "af_bella", "speed": 0.82, "text": "The phone feels every breath.", "sub": "The phone feels every breath."},
+  {"id": "v12", "voice": "af_bella", "speed": 0.82, "text": "Step two. It counts, and checks the rule for her age.", "sub": "Step two. It counts, and checks the rule for her age."},
+  {"id": "p01", "voice": "am_michael", "speed": 1.0, "text": "The rate is fifty-four breaths a minute. Refer today, and check for chest indrawing.", "asr": "The rate is fifty-four breaths a minute. Refer today, and check for chest in drawing.", "sub": "The rate is 54 breaths a minute. Refer today, and check for chest indrawing.", "phone": true},
+  {"id": "v13", "voice": "af_bella", "speed": 0.82, "text": "Step three. If the baby wriggles, it will not guess.", "asr": "Step 3. If the baby riggles, it will not guess.", "sub": "Step three. If the baby wriggles, it will not guess."},
+  {"id": "p02", "voice": "am_michael", "speed": 1.0, "text": "This reading is not reliable. Count the breaths by hand for one minute.", "sub": "This reading is not reliable. Count the breaths by hand for one minute.", "phone": true},
+  {"id": "v14", "voice": "af_bella", "speed": 0.82, "text": "It never names a disease. It needs no internet. Nothing leaves the phone.", "sub": "It never names a disease. It needs no internet. Nothing leaves the phone."},
+  {"id": "v15", "voice": "af_bella", "speed": 0.82, "text": "Tonight, the little girl goes to the clinic, in time.", "sub": "Tonight, the little girl goes to the clinic, in time."},
+  {"id": "v16", "voice": "af_bella", "speed": 0.78, "text": "That is Saans. It decides who is seen first.", "asr": "That is Sans. It decides who is seen first.", "sub": "That is SAANS. It decides who is seen first."}
+]

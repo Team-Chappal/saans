@@ -1,0 +1,67 @@
+1
+00:00:00,800 --> 00:00:07,310
+Every year, more than 725,000 children under five die from pneumonia.
+
+2
+00:00:10,400 --> 00:00:15,115
+For a child with a cough, the first decision often rests on one number.
+
+3
+00:00:17,400 --> 00:00:21,541
+A health worker counts the breaths by hand, for one full minute.
+
+4
+00:00:21,800 --> 00:00:26,168
+Count a few breaths wrong, and a child who needs care can be sent home.
+
+5
+00:00:27,400 --> 00:00:29,971
+And the count is never written down.
+
+6
+00:00:34,400 --> 00:00:36,200
+This is SAANS.
+
+7
+00:00:40,600 --> 00:00:44,442
+She rests her phone on the child's chest for 30 seconds.
+
+8
+00:00:46,600 --> 00:00:49,389
+The motion sensor follows every breath.
+
+9
+00:00:52,600 --> 00:00:57,800
+The phone applies the World Health Organization threshold, and gives a clear answer.
+
+10
+00:00:57,800 --> 00:01:00,400
+Spoken aloud, in her own language.
+
+11
+00:01:00,400 --> 00:01:06,267
+The rate is 54 breaths a minute. Refer today, and check for chest indrawing.
+
+12
+00:01:07,400 --> 00:01:10,826
+But if the phone moves, SAANS refuses to guess.
+
+13
+00:01:11,600 --> 00:01:16,370
+This reading is not reliable. Count the breaths by hand for one minute.
+
+14
+00:01:18,200 --> 00:01:24,453
+Its assistant can explain the decision. It can never change it, and it never names a disease.
+
+15
+00:01:25,400 --> 00:01:28,336
+Every sentence is checked before it is spoken.
+
+16
+00:01:32,600 --> 00:01:36,335
+No network. No server. Nothing leaves the phone.
+
+17
+00:01:40,200 --> 00:01:43,074
+SAANS. It decides who is seen first.

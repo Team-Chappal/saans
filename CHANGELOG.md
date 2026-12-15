@@ -98,3 +98,12 @@ Append only. Earlier entries are never edited or collapsed, because the log is t
 - The Python parity harness has not been executed.
 - The reference verifier is English-centric and does not handle Devanagari numerals.
 - The reference tests constrain arithmetic and rules, not a device, a model or a patient.
+
+## 1.3, 2026-12-15
+
+**Added**
+
+- `film/saans-story/`: "One Breath at a Time", a 96 second story film in the Mid-century Cartoon style of Lemo-Opuscar, with its treatment, source, credits, subtitles and build script. The miscount it shows is an illustrative example, and the phone screens are a concept interface.
+- `film/saans-launch/`: an earlier keynote-style cut of the same story.
+- `assets/media/`: a looping preview of the film.
+- The repository entry point now opens with the film preview, linked to the film on YouTube, and links the pitch deck.

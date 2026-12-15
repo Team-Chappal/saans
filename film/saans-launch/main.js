@@ -1,0 +1,13 @@
+import { renderFilm, setLines, subs, buildEvents, textsAt, DUR } from './film.js';
+const cv = document.getElementById('c'), g = cv.getContext('2d');
+await Promise.all([400, 500, 600, 700].flatMap(w => [`${w} 40px Inter`, `${w} 40px InterTight`, `${w} 40px JBMono`]).map(f => document.fonts.load(f)));
+const get = async (u, d) => { try { const r = await fetch(u); return r.ok ? await r.json() : d; } catch { return d; } };
+setLines(await get('lines.json', []), await get('voices/dur.json', null));
+const scratch = document.createElement('canvas'); scratch.width = 1920; scratch.height = 1080; const sg = scratch.getContext('2d');
+window.DUR = DUR;
+window.EV = buildEvents();
+window.SUBS = subs();
+window.TEXTS = t => textsAt(sg, t);
+const Q = new URLSearchParams(location.search);
+window.render = t => renderFilm(g, t, { nosub: Q.has('nosub') });
+window.READY = true;

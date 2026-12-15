@@ -9,3 +9,8 @@ node_modules/
 # OS
 .DS_Store
 Thumbs.db
+
+# Film render intermediates
+film/*/stills/
+film/*/voices/*.wav
+
