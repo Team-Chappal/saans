@@ -1,0 +1,17 @@
+{
+  "name": "saans",
+  "version": "1.2.0",
+  "private": true,
+  "type": "module",
+  "description": "SAANS specification, reference implementation and repository checks. No dependencies, no install step, no network permission.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test reference/test/",
+    "check": "node tools/check.mjs",
+    "demo": "node reference/demo.mjs",
+    "verify": "npm run check && npm test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
